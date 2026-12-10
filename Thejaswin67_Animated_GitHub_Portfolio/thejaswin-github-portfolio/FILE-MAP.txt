@@ -1,0 +1,13 @@
+THEJASWIN67 — ANIMATED GITHUB PROFILE
+=====================================
+
+README.md                         Main GitHub profile README
+hero.svg                          Animated intro with embedded selfie frames
+about-life.svg                    About and hobbies
+stack.svg                         Animated skill orbit and tool cards
+id-dashboard.svg                  Embedded portrait and profile dashboard
+connect.svg                       Pointing character and social links
+assets/developer-portrait.png     Prepared transparent portrait PNG
+assets/pointing-character.png    Original transparent pointing illustration
+.github/workflows/profile-3d.yml  Daily 3D contribution graph workflow
+SETUP.md                          Upload and activation instructions
